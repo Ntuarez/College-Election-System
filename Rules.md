@@ -1,0 +1,2 @@
+-No Campaigns should be active during elections
+-Any discrepancy leads to straight disqualification
